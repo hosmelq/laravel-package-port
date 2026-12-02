@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "hosmelq/laravel-anydoc",
+    "description": "Convert PDFs, Office files, and more to Markdown from Laravel.",
+    "repository": "https://github.com/hosmelq/laravel-anydoc",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-anydoc",
+            "url": "https://github.com/hosmelq/laravel-anydoc-rust"
+        }
+    }
+}
